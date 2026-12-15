@@ -18,4 +18,14 @@ echo "SENTENCIA 2";
 
 var_export($resultado2);
 
+$sentencia3 = "SELECT * FROM VAMPIROS WHERE EDAD = :EDAD AND NOMBRE = :NOMBRE";
+
+$parametros3 = array(":EDAD"=> 666,":NOMBRE"=> "DRACULA");
+
+$resultado3 = realizarQuery ($mi_conexion,$sentencia3,$parametros3,true);
+
+echo "SENTENCIA 3";
+
+var_export($resultado3);
+
 ?>
