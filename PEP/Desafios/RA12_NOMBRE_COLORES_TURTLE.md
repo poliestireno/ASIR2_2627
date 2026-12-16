@@ -19,7 +19,7 @@ colores = ["red", "orange", "gold", "green", "blue", "purple"]
 Con un **bucle `for`**, recorre tu nombre completo **letra a letra** (usa `enumerate()` para tener a la vez la posición y la letra). Para cada letra que no sea un espacio:
 
 1. Dibuja, en la posición actual, un **cuadrado relleno** del tamaño que elijas, con un color tomado de la lista `colores` de forma **cíclica** (usando el operador `%`, igual que en los ejercicios de Turtle de la sesión de funciones: `colores[i % len(colores)]`). Para dibujar el cuadrado usarás otro bucle `for` (4 vueltas de avanzar y girar 90°), dentro de un `begin_fill()` ... `end_fill()`.
-2. Escribe la letra **encima** del cuadrado, con `turtle.write()`, en un color que se lea bien sobre el fondo (por ejemplo, blanco o negro) y con una letra grande (`font=(..., 24, "bold")`).
+2. Escribe la letra **dentro** del cuadrado, con `turtle.write()`, en un color que se lea bien sobre el fondo (por ejemplo, blanco o negro) y con una letra grande (`font=(..., 24, "bold")`). Ojo con la posición: al avanzar y girar a la derecha, el cuadrado se dibuja hacia abajo desde el punto donde lo empiezas, así que la letra va un poco **por debajo** de ese punto, no por encima — si no, queda sobre el fondo blanco y no se ve.
 3. Avanza la posición para la siguiente letra. Si la letra es un espacio, simplemente avanza un poco más sin dibujar ningún cuadrado.
 
 ### Paso 3 · Que quepa en pantalla
